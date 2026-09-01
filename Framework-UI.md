@@ -3,8 +3,8 @@
 UI 系统是框架中使用最频繁的子系统，提供层级管理、面板动态加载/复用、控件自动注册与事件绑定。
 
 源码：
-- [UIMgr.cs](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scripts/Core/Framework/UI/UIMgr.cs)
-- [BasePanel.cs](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scripts/Core/Framework/UI/BasePanel.cs)
+- [UIMgr.cs](../tree/main/Assets/_Project/Scripts/Core/Framework/UI/UIMgr.cs)
+- [BasePanel.cs](../tree/main/Assets/_Project/Scripts/Core/Framework/UI/BasePanel.cs)
 
 ## 1. 架构概览
 
