@@ -8,7 +8,7 @@
 | AssetBundle | [ABMgr](../tree/main/Assets/_Project/Scripts/Core/Framework/AB/ABMgr.cs) | 运行时/打包后的主要资源通道 | `StreamingAssets/` |
 | AB 封装入口 | [ABResMgr](../tree/main/Assets/_Project/Scripts/Core/Framework/AB/ABResMgr.cs) | 业务层统一调用 AB（可切 Editor 模式） | 同 ABMgr |
 | Editor 模式 | [EditorResMgr](../tree/main/Assets/_Project/Scripts/Core/Framework/EditorRes/EditorResMgr.cs) | 开发期免打 AB 直接加载源资产 | `Assets/Editor/ArtRes/` |
-| 网络 | [UWQResMgr]../tree/main/Assets/_Project/Scripts/Core/Framework/UWQ/UWQResMgr.cs) | 通过 UnityWebRequest 下载远端资源 | http/ftp/file 协议 |
+| 网络 | [UWQResMgr](../tree/main/Assets/_Project/Scripts/Core/Framework/UWQ/UWQResMgr.cs) | 通过 UnityWebRequest 下载远端资源 | http/ftp/file 协议 |
 
 ---
 
