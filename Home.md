@@ -23,7 +23,7 @@
 
 ### 框架核心（Framework）
 
-- [框架总览与单例系统](./Framework-Overview.md) —— `BaseManager` / `SingletonMono` / `SingletonAutoMono`
+- [框架总览与单例系统](./Framework-Overview) —— `BaseManager` / `SingletonMono` / `SingletonAutoMono`
 - [事件中心 EventCenter](./Framework-EventCenter.md) —— 模块解耦通信
 - [资源管理](./Framework-Resources.md) —— `ResMgr` / `ABMgr` / `ABResMgr` / `EditorResMgr` / `UWQResMgr`
 - [UI 系统](./Framework-UI.md) —— `UIMgr` / `BasePanel` / 层级管理
