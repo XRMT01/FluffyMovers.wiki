@@ -24,28 +24,28 @@
 ### 框架核心（Framework）
 
 - [框架总览与单例系统](./Framework-Overview) —— `BaseManager` / `SingletonMono` / `SingletonAutoMono`
-- [事件中心 EventCenter](./Framework-EventCenter.md) —— 模块解耦通信
-- [资源管理](./Framework-Resources.md) —— `ResMgr` / `ABMgr` / `ABResMgr` / `EditorResMgr` / `UWQResMgr`
-- [UI 系统](./Framework-UI.md) —— `UIMgr` / `BasePanel` / 层级管理
-- [对象池 Pool](./Framework-Pool.md) —— GameObject 池与逻辑对象池
-- [定时器 Timer](./Framework-Timer.md) —— 基于协程的定时任务
-- [输入管理 Input](./Framework-Input.md) —— 键鼠监听与可重绑按键
-- [音频管理 Music](./Framework-Audio.md) —— 背景音乐与音效
-- [场景管理 Scene](./Framework-Scene.md) —— 同步/异步切场景
-- [Mono 管理](./Framework-Mono.md) —— 帧事件分发中枢
-- [工具类 Util](./Framework-Utils.md) —— 数学/文本/加密工具
+- [事件中心 EventCenter](./Framework-EventCenter) —— 模块解耦通信
+- [资源管理](./Framework-Resources) —— `ResMgr` / `ABMgr` / `ABResMgr` / `EditorResMgr` / `UWQResMgr`
+- [UI 系统](./Framework-UI) —— `UIMgr` / `BasePanel` / 层级管理
+- [对象池 Pool](./Framework-Pool) —— GameObject 池与逻辑对象池
+- [定时器 Timer](./Framework-Timer) —— 基于协程的定时任务
+- [输入管理 Input](./Framework-Input) —— 键鼠监听与可重绑按键
+- [音频管理 Music](./Framework-Audio) —— 背景音乐与音效
+- [场景管理 Scene](./Framework-Scene) —— 同步/异步切场景
+- [Mono 管理](./Framework-Mono) —— 帧事件分发中枢
+- [工具类 Util](./Framework-Utils) —— 数学/文本/加密工具
 
 ### 业务
 
-- [角色控制 Character](./Gameplay-Character.md) —— 角色移动与 Q 弹形变
+- [角色控制 Character](./Gameplay-Character) —— 角色移动与 Q 弹形变
 
 ### 规范
 
-- [开发约定与最佳实践](./Conventions.md) —— 命名、目录、新增模块规范
+- [开发约定与最佳实践](./Conventions) —— 命名、目录、新增模块规范
 
 ## 🗂️ 关键路径
 
-- 框架代码：[Assets/_Project/Scripts/Core/Framework](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scripts/Core/Framework)
+- 框架代码：[Assets/_Project/Scripts/Core/Framework](../FluffyMovers/Assets/_Project/Scripts/Core/Framework)
 - 业务代码：[Assets/_Project/Scripts](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scripts)
 - 美术资源：[Assets/_Project/Art](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Art)
 - 场景文件：[Assets/_Project/Scenes](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scenes)
