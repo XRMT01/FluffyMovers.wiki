@@ -45,7 +45,7 @@
 
 ## 🗂️ 关键路径
 
-- 框架代码：[Assets/_Project/Scripts/Core/Framework](../Assets/_Project/Scripts/Core/Framework)
+- 框架代码：[Assets/_Project/Scripts/Core/Framework](../tree/main/Assets/_Project/Scripts/Core/Framework)
 - 业务代码：[Assets/_Project/Scripts](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scripts)
 - 美术资源：[Assets/_Project/Art](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Art)
 - 场景文件：[Assets/_Project/Scenes](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scenes)
