@@ -4,11 +4,11 @@
 
 | 通道 | 主类 | 适用场景 | 资源位置 |
 | --- | --- | --- | --- |
-| Resources | [ResMgr](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scripts/Core/Framework/Res/ResMgr.cs) | 简单常驻资源（如 UICamera/Canvas/EventSystem 预制体） | `Assets/Resources/` |
-| AssetBundle | [ABMgr](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scripts/Core/Framework/AB/ABMgr.cs) | 运行时/打包后的主要资源通道 | `StreamingAssets/` |
-| AB 封装入口 | [ABResMgr](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scripts/Core/Framework/AB/ABResMgr.cs) | 业务层统一调用 AB（可切 Editor 模式） | 同 ABMgr |
-| Editor 模式 | [EditorResMgr](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scripts/Core/Framework/EditorRes/EditorResMgr.cs) | 开发期免打 AB 直接加载源资产 | `Assets/Editor/ArtRes/` |
-| 网络 | [UWQResMgr](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scripts/Core/Framework/UWQ/UWQResMgr.cs) | 通过 UnityWebRequest 下载远端资源 | http/ftp/file 协议 |
+| Resources | [ResMgr](../tree/main/Assets/_Project/Scripts/Core/Framework/Res/ResMgr.cs) | 简单常驻资源（如 UICamera/Canvas/EventSystem 预制体） | `Assets/Resources/` |
+| AssetBundle | [ABMgr](../tree/main/Assets/_Project/Scripts/Core/Framework/AB/ABMgr.cs) | 运行时/打包后的主要资源通道 | `StreamingAssets/` |
+| AB 封装入口 | [ABResMgr](../tree/main/Assets/_Project/Scripts/Core/Framework/AB/ABResMgr.cs) | 业务层统一调用 AB（可切 Editor 模式） | 同 ABMgr |
+| Editor 模式 | [EditorResMgr](../tree/main/Assets/_Project/Scripts/Core/Framework/EditorRes/EditorResMgr.cs) | 开发期免打 AB 直接加载源资产 | `Assets/Editor/ArtRes/` |
+| 网络 | [UWQResMgr]../tree/main/Assets/_Project/Scripts/Core/Framework/UWQ/UWQResMgr.cs) | 通过 UnityWebRequest 下载远端资源 | http/ftp/file 协议 |
 
 ---
 
