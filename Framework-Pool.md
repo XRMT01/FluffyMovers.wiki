@@ -3,8 +3,8 @@
 对象池用于复用频繁创建/销毁的对象，降低 GC 与实例化开销。框架提供两种池：**GameObject 池**与**逻辑对象池（纯 C# 对象）**。
 
 源码：
-- [PoolMgr.cs](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scripts/Core/Framework/Pool/PoolMgr.cs)
-- [PoolObj.cs](file:///e:/Project/FluffyMovers/FluffyMovers/Assets/_Project/Scripts/Core/Framework/Pool/PoolObj.cs)
+- [PoolMgr.cs](../tree/main/Assets/_Project/Scripts/Core/Framework/Pool/PoolMgr.cs)
+- [PoolObj.cs](../tree/main/Assets/_Project/Scripts/Core/Framework/Pool/PoolObj.cs)
 
 ## 1. 架构概览
 
